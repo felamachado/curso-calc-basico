@@ -8,8 +8,9 @@ Sitio publicado: https://felamachado.github.io/curso-calc-basico/
 
 ### Módulo 1 · Primeros pasos
 
-- [La biblioteca de la facultad](modulo-1/recorrido/) (empezá acá): recorrido guiado de unos 15 minutos. Primero reconocés las partes de la ventana de Calc señalándolas, y después armás una planilla de 3 hojas (Préstamos, Devoluciones y Reservas), con los encabezados en la fila 1 y registros debajo. Da pistas escalonadas y devoluciones al momento, sin nota.
-- [Práctica corta: primeros pasos](modulo-1/practica/): siete consignas breves para moverse por las celdas y guardar el archivo.
+- [La biblioteca de la facultad](modulo-1/recorrido/): recorrido guiado de unos 20 minutos, en 6 etapas que se pueden hacer en cualquier orden: reconocer las partes de la ventana de Calc, ubicar celdas, crear y nombrar hojas, escribir encabezados en la fila 1, cargar registros (incluido el truco del apóstrofo para no perder ceros iniciales) y guardar en .ods. Da pistas escalonadas y devoluciones al momento, sin nota, y recuerda lo que ya hiciste.
+
+La dirección vieja `modulo-1/practica/` redirige al recorrido.
 
 ## Cómo están hechos
 
