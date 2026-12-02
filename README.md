@@ -16,6 +16,10 @@ La dirección vieja `modulo-1/practica/` redirige al recorrido.
 
 - [Módulo 2 – Recorrido guiado: La cantina de la facultad](https://felamachado.github.io/curso-calc-basico/modulo-2/recorrido/): siete etapas para seleccionar rangos, aplicar negrita, color y bordes, dar formato moneda sin decimales, combinar el título, ajustar columnas y comparar Valores solo con el pegado común.
 
+### Módulo 3 · Fórmulas y funciones
+
+- [Módulo 3 – Recorrido guiado: El centro de copiado de la facultad](https://felamachado.github.io/curso-calc-basico/modulo-3/recorrido/): siete etapas para crear una serie, ordenar por dos criterios, calcular importes, copiar fórmulas con referencias relativas y absolutas, recalcular y usar SUMA y PROMEDIO.
+
 ## Cómo están hechos
 
 Cada recurso es un único archivo HTML, sin librerías externas ni servidor: funciona sin conexión una vez abierto, se adapta al celular y se puede usar con teclado. No se guarda ningún dato personal; a lo sumo, el navegador recuerda en qué paso quedaste.
