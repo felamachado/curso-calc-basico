@@ -20,6 +20,14 @@ La dirección vieja `modulo-1/practica/` redirige al recorrido.
 
 - [Módulo 3 – Recorrido guiado: El centro de copiado de la facultad](https://felamachado.github.io/curso-calc-basico/modulo-3/recorrido/): siete etapas para crear una serie, ordenar por dos criterios, calcular importes, copiar fórmulas con referencias relativas y absolutas, recalcular y usar SUMA y PROMEDIO.
 
+### Módulo 4 · Funciones y formato condicional
+
+- [Módulo 4 – Recorrido guiado: La oficina de becas](https://felamachado.github.io/curso-calc-basico/modulo-4/recorrido/): asistente de funciones, MAX, MIN, CONTAR, REDONDEAR, IZQUIERDA, unir textos con &, AÑO y HOY, y formato condicional.
+
+### Módulo 5 · Repaso integrador
+
+- [Módulo 5 – Repaso: La planilla heredada](https://felamachado.github.io/curso-calc-basico/modulo-5/repaso/): una planilla con 10 problemas de los cuatro módulos para encontrar y arreglar. Al final, un informe indica qué módulo repasar. La tipografía de títulos (Source Serif 4, licencia SIL OFL) está alojada en el propio sitio.
+
 ## Cómo están hechos
 
 Cada recurso es un único archivo HTML, sin librerías externas ni servidor: funciona sin conexión una vez abierto, se adapta al celular y se puede usar con teclado. No se guarda ningún dato personal; a lo sumo, el navegador recuerda en qué paso quedaste.
